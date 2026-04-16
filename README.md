@@ -31,15 +31,15 @@ This repository contains basic Python programs developed as part of training.
   * One special character
 
 ---
-
 ## ▶️ How to Run
 
 Open terminal in project folder and run:
 
+```
 py Assignment_ATM.py
 py Assignment_BillCal.py
 py Assignment_SecLogin.py
-
+```
 ---
 
 ## 📝 Notes
